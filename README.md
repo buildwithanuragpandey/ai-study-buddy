@@ -68,7 +68,7 @@ Most students struggle with three things: **understanding concepts**, **staying 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/anuragpandey1rkt-cmyk/ai-study-buddy.git
+git clone https://github.com/buildwithanuragpandey/ai-study-buddy
 cd ai-study-buddy
 ```
 
